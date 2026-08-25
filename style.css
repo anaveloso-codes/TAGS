@@ -1,0 +1,87 @@
+body {
+    background-color: #800033;
+    font-family: Arial;
+    margin: 20px;
+}
+header {
+    background-color: #d98aaa;
+    padding: 20px;
+}
+h1 {
+    font-family: Georgia;
+    font-weight: normal;
+    margin: 0;
+}
+h2 {
+    font-family: Georgia;
+    font-weight: normal;
+    margin-top: 5px;
+}
+nav {
+    background-color: white;
+    padding: 12px;
+    margin-top: 20px;
+}
+nav a {
+    color: #800033;
+    text-decoration: none;
+    margin-right: 30px;
+    font-weight: bold;
+}
+main {
+    display: flex;
+    margin-top: 15px;
+}
+article {
+    background-color: #f5f5f5;
+    width: 60%;
+    padding: 20px;
+}
+aside {
+    background-color: #f5f5f5;
+    width: 40%;
+    padding: 20px;
+    margin-left: 15px;
+}
+h3 {
+    color: #800033;
+}
+p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+figure {
+    text-align: center;
+    margin-top: 25px;
+}
+img {
+    width: 80%;
+}
+figcaption {
+    font-size: 12px;
+    margin-top: 5px;
+}
+button {
+    background-color: #800033;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin-top: 10px;
+}
+button:hover {
+    background-color: #a60044;
+}
+dialog {
+    padding: 20px;
+    border: 2px solid #800033;
+}
+footer {
+    background-color: #d98aaa;
+    padding: 25px;
+    margin-top: 15px;
+    text-align: center;
+}
+footer p {
+    font-weight: bold;
+    font-size: 12px;
+}        
